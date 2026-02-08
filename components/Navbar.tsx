@@ -1,6 +1,6 @@
 
 import React, { useState, useEffect } from 'react';
-import { Search, User, Layers, Sparkles, BookOpen, Briefcase } from 'lucide-react';
+import { Search, User, Layers, Sparkles, Briefcase } from 'lucide-react';
 import { PageType } from '../types';
 
 interface Props {
@@ -36,13 +36,9 @@ const Navbar: React.FC<Props> = ({ onNavigate, compareCount }) => {
           <button onClick={() => onNavigate('search')} className="hover:text-[#D4AF37] transition-colors flex items-center gap-1">
             <Briefcase size={14} /> Compare
           </button>
-          <button className="hover:text-[#D4AF37] transition-colors flex items-center gap-1">
-            <BookOpen size={14} /> Ingredients
-          </button>
           <button onClick={() => onNavigate('quiz')} className="hover:text-[#D4AF37] transition-colors flex items-center gap-1">
             <Sparkles size={14} /> Skin Quiz
           </button>
-          <button className="hover:text-[#D4AF37] transition-colors">Brands</button>
         </div>
 
         {/* Actions */}
